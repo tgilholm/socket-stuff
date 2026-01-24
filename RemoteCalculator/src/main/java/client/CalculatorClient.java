@@ -1,9 +1,5 @@
 package client;
 
-import org.apache.logging.log4j.LogManager;
-import org.apache.logging.log4j.Logger;
-import server.CalculatorServer;
-import server.RunServer;
 import shared.CalculatorInterface;
 
 import java.rmi.NotBoundException;
@@ -17,7 +13,6 @@ import java.rmi.registry.Registry;
 public class CalculatorClient
 {
     private final static int port = 1099;
-    private static final Logger logger = LogManager.getLogger(CalculatorClient.class);
     private CalculatorInterface server; // Server stub
 
 
