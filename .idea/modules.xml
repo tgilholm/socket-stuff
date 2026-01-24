@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/JavaRMI.iml" filepath="$PROJECT_DIR$/JavaRMI.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/JavaRMI.main.iml" filepath="$PROJECT_DIR$/.idea/modules/JavaRMI.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/JavaRMI.test.iml" filepath="$PROJECT_DIR$/.idea/modules/JavaRMI.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/JavaSockets.iml" filepath="$PROJECT_DIR$/JavaSockets.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/JavaSockets.main.iml" filepath="$PROJECT_DIR$/.idea/modules/JavaSockets.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/JavaSockets.test.iml" filepath="$PROJECT_DIR$/.idea/modules/JavaSockets.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RemoteCalculator.iml" filepath="$PROJECT_DIR$/RemoteCalculator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/RemoteCalculator.main.iml" filepath="$PROJECT_DIR$/.idea/modules/RemoteCalculator.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/RemoteCalculator.test.iml" filepath="$PROJECT_DIR$/.idea/modules/RemoteCalculator.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/socket-stuff.iml" filepath="$PROJECT_DIR$/.idea/socket-stuff.iml" />
+    </modules>
+  </component>
+</project>

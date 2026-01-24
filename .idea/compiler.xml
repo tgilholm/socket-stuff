@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel>
+      <module name="JavaRMI" target="21" />
+      <module name="JavaRMI.main" target="21" />
+      <module name="JavaRMI.test" target="21" />
+      <module name="JavaSockets" target="21" />
+      <module name="JavaSockets.main" target="21" />
+      <module name="JavaSockets.test" target="21" />
+      <module name="RemoteCalculator" target="21" />
+      <module name="RemoteCalculator.main" target="21" />
+      <module name="RemoteCalculator.test" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
